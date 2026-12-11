@@ -1,5 +1,8 @@
 # Murmur
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** See [prietus/irkt](https://github.com/prietus/irkt) instead.
+
 [murmur.priet.us](https://murmur.priet.us) — A native, opinionated IRC client. Built in Rust with [iced](https://iced.rs).
 
 Murmur is a quiet client. Joins, parts, and noise fade into the background; conversation gets the foreground. Subtle by default, with `/dimm` for focus mode, inline media previews, tab-complete, command palette (⌘K), built-in emoji picker, per-channel logs, and SASL PLAIN / EXTERNAL (CertFP).
